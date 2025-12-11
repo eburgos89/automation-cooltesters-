@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite thread-count="1" parallel="tests" name="Failed suite [Regression]" guice-stage="DEVELOPMENT">
+  <test thread-count="1" parallel="tests" name="Regression Login(failed)">
+    <classes>
+      <class name="saucedemo.LoginPOM">
+        <methods>
+          <include name="test002"/>
+          <include name="beforeTest"/>
+          <include name="afterTest"/>
+          <include name="test004"/>
+          <include name="test003"/>
+        </methods>
+      </class> <!-- saucedemo.LoginPOM -->
+    </classes>
+  </test> <!-- Regression Login(failed) -->
+</suite> <!-- Failed suite [Regression] -->

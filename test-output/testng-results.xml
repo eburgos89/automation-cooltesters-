@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[>>>> Info: Launching... https://www.saucedemo.com/]]>
+    </line>
+    <line>
+      <![CDATA[>>>> Info: Launching... https://www.saucedemo.com/]]>
+    </line>
+    <line>
+      <![CDATA[>>>> Info: Launching... https://www.saucedemo.com/]]>
+    </line>
+    <line>
+      <![CDATA[>>>> Info: Launching... https://www.saucedemo.com/]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-02T23:51:16Z" name="Regression" finished-at="2025-12-02T23:51:24Z" duration-ms="7840">
+    <groups>
+    </groups>
+    <test started-at="2025-12-02T23:51:16Z" name="Regression Login" finished-at="2025-12-02T23:51:24Z" duration-ms="7840">
+      <class name="saucedemo.LoginPOM">
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:saucedemo.LoginPOM@6d763516]" started-at="2025-12-02T23:51:16Z" name="beforeTest" finished-at="2025-12-02T23:51:19Z" duration-ms="2332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method signature="test001()[pri:0, instance:saucedemo.LoginPOM@6d763516]" started-at="2025-12-02T23:51:19Z" name="test001" finished-at="2025-12-02T23:51:21Z" duration-ms="2297" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[>>>> Info: Launching... https://www.saucedemo.com/]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test001 -->
+        <test-method signature="test002()[pri:0, instance:saucedemo.LoginPOM@6d763516]" started-at="2025-12-02T23:51:21Z" name="test002" finished-at="2025-12-02T23:51:22Z" duration-ms="968" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[>>>> Info: Launching... https://www.saucedemo.com/]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test002 -->
+        <test-method signature="test003()[pri:0, instance:saucedemo.LoginPOM@6d763516]" started-at="2025-12-02T23:51:22Z" name="test003" finished-at="2025-12-02T23:51:23Z" duration-ms="872" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[>>>> Info: Launching... https://www.saucedemo.com/]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test003 -->
+        <test-method signature="test004()[pri:0, instance:saucedemo.LoginPOM@6d763516]" started-at="2025-12-02T23:51:23Z" name="test004" finished-at="2025-12-02T23:51:24Z" duration-ms="878" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[>>>> Info: Launching... https://www.saucedemo.com/]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test004 -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:saucedemo.LoginPOM@6d763516]" started-at="2025-12-02T23:51:24Z" name="afterTest" finished-at="2025-12-02T23:51:24Z" duration-ms="472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- saucedemo.LoginPOM -->
+    </test> <!-- Regression Login -->
+  </suite> <!-- Regression -->
+</testng-results>
